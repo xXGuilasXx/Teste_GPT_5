@@ -4,8 +4,26 @@ This template provides a minimal setup to get React working in Vite with HMR and
 
 Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Aurum Tasks — Gerenciador de Tarefas (Vite + React + Tailwind)
+
+Aplicação de lista de tarefas com UI moderna, responsiva e temas claro/escuro com paleta gold/preto (escuro) e cinza/gold (claro). Persistência local usando localStorage.
+
+Principais recursos:
+- Criar, editar, concluir e excluir tarefas
+- Busca, filtro (todas/abertas/concluídas) e ordenação (criação, prazo, prioridade)
+- Tags, notas, prioridade e prazo
+- Tema claro/escuro com preferência salva
+
+Como rodar:
+
+1. Instale dependências
+2. Inicie o servidor de desenvolvimento
+
+Scripts úteis:
+
+- `npm run dev` — ambiente de desenvolvimento
+- `npm run build` — build de produção
+- `npm run preview` — pré-visualização do build
 
 ## Expanding the ESLint configuration
 
